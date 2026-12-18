@@ -2,33 +2,33 @@
   "allocations": [
     {
       "base_dollars": 1000.0,
-      "final_weight": 0.3310048109965636,
+      "final_weight": 0.3306773333333333,
       "name": "Vanguard Information Technology ETF",
       "opportunity_score": 0.212,
-      "reserve_dollars": 204.03,
+      "reserve_dollars": 240.04,
       "strategy": "mean_reversion",
       "symbol": "VGT",
-      "total_dollars": 1204.03
+      "total_dollars": 1240.04
     },
     {
       "base_dollars": 1000.0,
-      "final_weight": 0.3331216494845361,
+      "final_weight": 0.33309066666666665,
       "name": "Vanguard Total Stock Market ETF",
       "opportunity_score": 0.22,
-      "reserve_dollars": 211.73,
+      "reserve_dollars": 249.09,
       "strategy": "mean_reversion",
       "symbol": "VTI",
-      "total_dollars": 1211.73
+      "total_dollars": 1249.09
     },
     {
       "base_dollars": 1000.0,
-      "final_weight": 0.33587353951890037,
+      "final_weight": 0.336232,
       "name": "Vanguard S&P 500 ETF",
       "opportunity_score": 0.2304,
-      "reserve_dollars": 221.74,
+      "reserve_dollars": 260.87,
       "strategy": "mean_reversion",
       "symbol": "VOO",
-      "total_dollars": 1221.74
+      "total_dollars": 1260.87
     }
   ],
   "config": {
@@ -68,7 +68,7 @@
     "tilt_strength": 0.12
   },
   "disclaimer": "For personal education and research only. Not financial advice.",
-  "generated_at": "2026-12-17T02:38:22.476507+00:00",
+  "generated_at": "2026-12-18T01:37:02.598678+00:00",
   "latest_market_date": "2026-12-16",
   "metrics": [
     {
@@ -175,65 +175,65 @@
     "dip_uptrend": [
       {
         "base_dollars": 1000.0,
-        "final_weight": 0.3087659574468085,
+        "final_weight": 0.300344,
         "name": "Vanguard Information Technology ETF",
         "opportunity_score": 0.0229,
-        "reserve_dollars": 88.4,
+        "reserve_dollars": 126.29,
         "strategy": "dip_uptrend",
         "symbol": "VGT",
-        "total_dollars": 1088.4
+        "total_dollars": 1126.29
       },
       {
         "base_dollars": 1000.0,
-        "final_weight": 0.3453418439716312,
+        "final_weight": 0.34946133333333335,
         "name": "Vanguard Total Stock Market ETF",
         "opportunity_score": 0.0563,
-        "reserve_dollars": 217.33,
+        "reserve_dollars": 310.48,
         "strategy": "dip_uptrend",
         "symbol": "VTI",
-        "total_dollars": 1217.33
+        "total_dollars": 1310.48
       },
       {
         "base_dollars": 1000.0,
-        "final_weight": 0.34588936170212764,
+        "final_weight": 0.35019733333333336,
         "name": "Vanguard S&P 500 ETF",
         "opportunity_score": 0.0568,
-        "reserve_dollars": 219.26,
+        "reserve_dollars": 313.24,
         "strategy": "dip_uptrend",
         "symbol": "VOO",
-        "total_dollars": 1219.26
+        "total_dollars": 1313.24
       }
     ],
     "mean_reversion": [
       {
         "base_dollars": 1000.0,
-        "final_weight": 0.3310048109965636,
+        "final_weight": 0.3306773333333333,
         "name": "Vanguard Information Technology ETF",
         "opportunity_score": 0.212,
-        "reserve_dollars": 204.03,
+        "reserve_dollars": 240.04,
         "strategy": "mean_reversion",
         "symbol": "VGT",
-        "total_dollars": 1204.03
+        "total_dollars": 1240.04
       },
       {
         "base_dollars": 1000.0,
-        "final_weight": 0.3331216494845361,
+        "final_weight": 0.33309066666666665,
         "name": "Vanguard Total Stock Market ETF",
         "opportunity_score": 0.22,
-        "reserve_dollars": 211.73,
+        "reserve_dollars": 249.09,
         "strategy": "mean_reversion",
         "symbol": "VTI",
-        "total_dollars": 1211.73
+        "total_dollars": 1249.09
       },
       {
         "base_dollars": 1000.0,
-        "final_weight": 0.33587353951890037,
+        "final_weight": 0.336232,
         "name": "Vanguard S&P 500 ETF",
         "opportunity_score": 0.2304,
-        "reserve_dollars": 221.74,
+        "reserve_dollars": 260.87,
         "strategy": "mean_reversion",
         "symbol": "VOO",
-        "total_dollars": 1221.74
+        "total_dollars": 1260.87
       }
     ],
     "momentum": [
@@ -270,10 +270,10 @@
     ]
   },
   "volatility": {
-    "average_20d": 24.250999927520752,
-    "latest_close": 23.770000457763672,
-    "latest_date": "2026-12-16",
-    "regime": "elevated",
+    "average_20d": 23.847999858856202,
+    "latest_close": 20.3799991607666,
+    "latest_date": "2026-12-17",
+    "regime": "normal",
     "symbol": "^VIX"
   }
 }
