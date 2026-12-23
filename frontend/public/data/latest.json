@@ -68,7 +68,7 @@
     "tilt_strength": 0.12
   },
   "disclaimer": "For personal education and research only. Not financial advice.",
-  "generated_at": "2026-12-22T03:24:52.533101+00:00",
+  "generated_at": "2026-12-23T02:41:06.344872+00:00",
   "latest_market_date": "2026-12-21",
   "metrics": [
     {
@@ -267,9 +267,9 @@
     ]
   },
   "volatility": {
-    "average_20d": 22.44199981689453,
-    "latest_close": 17.0,
-    "latest_date": "2026-12-21",
+    "average_20d": 21.991499805450438,
+    "latest_close": 17.350000381469727,
+    "latest_date": "2026-12-22",
     "regime": "normal",
     "symbol": "^VIX"
   }
